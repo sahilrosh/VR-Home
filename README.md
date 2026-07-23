@@ -20,9 +20,9 @@ Main demo — VR Home digital twin in action (1.5× speed):
 
 ### Room tours
 
-| Green Room | Blue Room | Red Room |
+| Green Room | Blue Room | Pink Room |
 |:---:|:---:|:---:|
-| ![Green room](docs/demo/room-green.gif) | ![Blue room](docs/demo/room-blue.gif) | ![Red room](docs/demo/room-red.gif) |
+| ![Green room](docs/demo/room-green.gif) | ![Blue room](docs/demo/room-blue.gif) | ![Pink room](docs/demo/room-red.gif) |
 
 ---
 
