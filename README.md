@@ -14,7 +14,7 @@ Main demo — VR Home digital twin in action (1.5× speed):
 
 ![VR Home main demo](docs/demo/demo-main.gif)
 
-### Project overview
+### Light and Fan control using web-page
 
 ![VR Home project overview](docs/demo/demo-overview.gif)
 
